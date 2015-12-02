@@ -1,10 +1,10 @@
-# ``/**``
-#  ``* The Lobby Class extends BasicGameState since it is a new state of the program.``
-#  ``* The Lobby handles player connections and makes sure that enough people are connected``
-#  ``* in order to play the game. The status of the player (ready to play/not ready) is toggled through``
-#  ``* the lobby``
-#  ``* Created by TMA.``
-#  ``*/``
+
+ * The Lobby Class extends BasicGameState since it is a new state of the program.
+ * The Lobby handles player connections and makes sure that enough people are connected
+ * in order to play the game. The status of the player (ready to play/not ready) is toggled through
+ * the lobby
+ * Created by TMA.
+
 
 
 The lobby class of the game. It's one of the 3 states the game can be in, therefore it extends basicgamestate
