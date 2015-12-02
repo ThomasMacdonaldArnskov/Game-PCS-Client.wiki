@@ -46,5 +46,5 @@ Slick render <br />
 Slick statebasedgame id <br />
 `public int getID() {}` <br />
 
-`public void updateLibrary() throws IOException {}`<br />
-updates the library. A lot of servercalls to see if the player is ready or not, which role he has, if the game has been started and which is his player ID
+updates the library. A lot of servercalls to see if the player is ready or not, which role he has, if the game has been started and which is his player ID <br />
+`public void updateLibrary() throws IOException {}`
