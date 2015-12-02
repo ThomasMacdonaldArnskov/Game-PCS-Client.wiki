@@ -24,15 +24,15 @@ Slick update
 `public void render(GameContainer gc, StateBasedGame sbg, Graphics g) throws SlickException {}`
 Slick render
 
-    /**
-     * @param gc      the game container passed through every instance of SLICK2D
-     * @param button  - The button that is supposed to be toggled
-     * @param list    - the Player
-     * @param indexNo - the position of the player within the array
-     *                togglePlayerStatus sees if a player in the player class is ready and
-     *                toggles the image of the button (ready/not ready) and sets the playerReady
-     *                status to the opposite of what it was
-     */
+`    /**`
+     `* @param gc      the game container passed through every instance of SLICK2D`
+     `* @param button  - The button that is supposed to be toggled`
+     `* @param list    - the Player`
+     `* @param indexNo - the position of the player within the array`
+     `*                togglePlayerStatus sees if a player in the player class is ready and`
+     `*                toggles the image of the button (ready/not ready) and sets the playerReady`
+     `*                status to the opposite of what it was`
+     `*/`
 `public void togglePlayerStatus(GameContainer gc, Button button, List<Player> list, int indexNo) {}`
 
 `public int getID() {}`
