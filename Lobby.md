@@ -6,23 +6,23 @@
  ``* Created by TMA.``
  ``*/``
 
-`public class Lobby extends BasicGameState {}`
 
 The lobby class of the game. It's one of the 3 states the game can be in, therefore it extends basicgamestate
+`public class Lobby extends BasicGameState {}`
 
-
-`public Lobby(GameStateCommons gsc, ServerCalls serverCalls, List<Player> players) {}`
 
 The constructor takes a gamestatecommons class, used for transferring between lobby and gameboard, sort of a pseudo database. Servercalls is the call method for the server, players are obviously the players
+`public Lobby(GameStateCommons gsc, ServerCalls serverCalls, List<Player> players) {}`
+
     
-`public void init(GameContainer gc, StateBasedGame sbg) throws SlickException {}`
 Slick init
+`public void init(GameContainer gc, StateBasedGame sbg) throws SlickException {}`
 
-`public void update(GameContainer gc, StateBasedGame sbg, int i) throws SlickException {}`
 Slick update
+`public void update(GameContainer gc, StateBasedGame sbg, int i) throws SlickException {}`
 
-`public void render(GameContainer gc, StateBasedGame sbg, Graphics g) throws SlickException {}`
 Slick render
+`public void render(GameContainer gc, StateBasedGame sbg, Graphics g) throws SlickException {}`
 
 `    /**`
      `* @param gc      the game container passed through every instance of SLICK2D`
