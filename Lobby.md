@@ -13,18 +13,22 @@ The lobby class of the game. It's one of the 3 states the game can be in, theref
 `public class Lobby extends BasicGameState {}`
 
 
-The constructor takes a gamestatecommons class, used for transferring between lobby and gameboard, sort of a pseudo database. Servercalls is the call method for the server, players are obviously the players
+The constructor takes a gamestatecommons class, used for transferring between lobby and gameboard, sort of a pseudo database. Servercalls is the call method for the server, players are obviously the players <br />
 `public Lobby(GameStateCommons gsc, ServerCalls serverCalls, List<Player> players) {}`
 
     
-Slick init
+Slick init <br />
 `public void init(GameContainer gc, StateBasedGame sbg) throws SlickException {}`
 
-Slick update
+Slick update <br />
 `public void update(GameContainer gc, StateBasedGame sbg, int i) throws SlickException {}`
 
-Slick render
+Slick render <br />
 `public void render(GameContainer gc, StateBasedGame sbg, Graphics g) throws SlickException {}`
+<br />
+
+
+***
 
 `    /**`
      `* @param gc      the game container passed through every instance of SLICK2D`
@@ -35,10 +39,11 @@ Slick render
      `*                toggles the image of the button (ready/not ready) and sets the playerReady`
      `*                status to the opposite of what it was`
      `*/`
+<br />
 `public void togglePlayerStatus(GameContainer gc, Button button, List<Player> list, int indexNo) {}`
 
-`public int getID() {}`
-Slick statebasedgame id
+Slick statebasedgame id <br />
+`public int getID() {}` <br />
 
-`public void updateLibrary() throws IOException {}`
+`public void updateLibrary() throws IOException {}`<br />
 updates the library. A lot of servercalls to see if the player is ready or not, which role he has, if the game has been started and which is his player ID
