@@ -16,7 +16,9 @@ The lobby class of the game. It's one of the 3 states the game can be in, theref
 The constructor takes a gamestatecommons class, used for transferring between lobby and gameboard, sort of a pseudo database. Servercalls is the call method for the server, players are obviously the players <br />
 `public Lobby(GameStateCommons gsc, ServerCalls serverCalls, List<Player> players) {}`
 
-    
+***
+//SLICK METHODS <br />    
+
 Slick init <br />
 `public void init(GameContainer gc, StateBasedGame sbg) throws SlickException {}`
 
