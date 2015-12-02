@@ -1,4 +1,4 @@
-public class Lobby extends BasicGameState {}
+`public class Lobby extends BasicGameState {}`
 
 The lobby class of the game. It's one of the 3 states the game can be in, therefore it extends basicgamestate
 
